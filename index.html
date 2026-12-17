@@ -14,7 +14,8 @@
         <nav>
             <a href="#about">About</a> |
             <a href="#skills">Skills</a> |
-            <a href="#projects">Projects</a>
+            <a href="#projects">Projects</a> |
+            <a href="#contact">Contact</a>
         </nav>
     </header>
     <main>
@@ -81,6 +82,37 @@
                     tracking, filtering and Docker deployment</p>
                 <p>Status: Upcoming capstone project</p>
             </article>
+        </section>
+        <section id="contact">
+            <h2>Contact me</h2>
+            <p>Feel free to reach out for junior developer roles or project colaborations</p>
+            <form>
+                <div>
+                    <label for="full-name">Full name</label>
+                    <input type="text" id="full-name" name="fullname" placeholder="Enter your full name" required>
+                </div>
+                <div>
+                    <label for="email">Email Address</label>
+                    <input type="email" id="email" name="email" placeholder="name@example.com" required>
+                </div>
+                <div>
+                    <label for="subject">Subject</label>
+                    <select name="subject" id="subject" required>
+                        <option value="">Please choose an option</option>
+                        <option value="job">Junior Fullstack Opportunity</option>
+                        <option value="collaboration">Project Collaboration</option>
+                        <option value="other">General Question</option>
+                    </select>
+                </div>
+                <div>
+                    <label for="message">Message</label>
+                    <textarea name="message" id="message" rows="4" minlength="10" required
+                        placeholder="Write your message here (at least 10 characters ...)"></textarea>
+                </div>
+                <div>
+                    <button type="submit">Send Message</button>
+                </div>
+            </form>
         </section>
     </main>
     <footer>
