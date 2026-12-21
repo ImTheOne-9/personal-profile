@@ -9,28 +9,39 @@
 </head>
 
 <body>
-    <header class="container">
-        <h1>Đoàn Việt Hoàng</h1>
-        <p class="subtitle">Fullstack Web Developer (Typescript, React, Node.js, PostgreSQL)</p>
-        <nav>
-            <a href="#about">About</a> |
-            <a href="#skills">Skills</a> |
-            <a href="#projects">Projects</a> |
-            <a href="#contact">Contact</a>
-        </nav>
+    <header class="site-header">
+        <div class="container header-inner">
+            <div>
+                <h1>Đoàn Việt Hoàng</h1>
+                <p class="subtitle">Fullstack Web Developer (Typescript, React, Node.js, PostgreSQL)</p>
+            </div>
+            <nav class="main-nav">
+                <a href="#about">About</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
     </header>
     <main class="container">
         <section id="about">
             <h2>About me</h2>
-            <img src="https://avatars.githubusercontent.com/u/110813494?s=400&u=b0deeb398640c897ca5ee4ca7a754e74680d830f&v=4"
-                alt="Github profile avatar of Doan Viet Hoang" />
-            <p>Hello! I am Viet Hoang, a software developer in training focused on modern fullstack web development</p>
-            <p>My plan is to master core fundamentals from semantic frontend interfaces to backend architecture and
-                relational databases to build reliable, production-ready web applications</p>
+            <div class="about-content">
+                <img src="https://avatars.githubusercontent.com/u/110813494?s=400&u=b0deeb398640c897ca5ee4ca7a754e74680d830f&v=4"
+                    alt="Github profile avatar of Doan Viet Hoang" />
+                <div>
+                    <p>Hello! I am Viet Hoang, a software developer in training focused on modern fullstack web
+                        development
+                    </p>
+                    <p>My plan is to master core fundamentals from semantic frontend interfaces to backend architecture
+                        and
+                        relational databases to build reliable, production-ready web applications</p>
+                </div>
+            </div>
         </section>
         <section id="skills">
             <h2>Skill & Learn Roadmap</h2>
-            <ul>
+            <ul class="skill-list">
                 <li>Developer tools & Version Control: Terminal, Github</li>
                 <li>Frontend Developer: HTML5, CSS3, Typescript, React</li>
                 <li>Backend & Database: Node.js, Express, REST API, PostgreSQL</li>
